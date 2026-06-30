@@ -1,0 +1,8 @@
+CandidateID,Timestamp,FullName,Email,Phone,Applied_Role,Status,ATS_Score,Extracted_Skills
+9402fad7,2026-06-23 14:33:48,John Doe,john.doe@example.com,1234567890.0,Product Manager,Shortlisted,70,"Python, React, FastApi, SQL"
+9fc96816,2026-06-23 14:37:33,John Doe,john.doe@example.com,1234567890.0,Product Manager,Rejected,63,"Python, React, FastApi, SQL"
+4a2b1ac1,2026-06-23 14:37:53,John Doe,john.doe@example.com,1234567890.0,Software Engineer,Rejected,69,"Python, React, FastApi, SQL"
+67f71df3,2026-06-23 14:46:07,AI Error,,,Software Engineer,Rejected,0,"Error: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AQ.Ab8RN*****************************************Bojg. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}"
+6a27ee0a,2026-06-23 14:53:18,AI Error,,,Software Engineer,Rejected,0,"Error: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AQ.Ab8RN*****************************************Bojg. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}"
+a314aa07,2026-06-23 15:07:37,Unknown,,,Product Manager,Rejected,0,
+bde8edc4,2026-06-25 12:52:56,AI Error,,,Data Scientist,Rejected,0,"Error: Error code: 503 - [{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]"
